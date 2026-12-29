@@ -37,3 +37,7 @@ c++ -O3 -std=c++17 relaxed.cpp -o relaxed
 We checked the two lifts with scattered subword counts at orders five through seven and checked retained ends, lengths and alternating response separately through order 15. Two proof readers independently examined the argument on shared roots of varying filters and the separate counts for non-torsion roots, small orders and large orders. We also obtained the general fourth-root inequality in [relaxed.md](relaxed.md). The limiting question is still open. In particular these arguments do not exclude better seeds or prove that a persistent delay overhead is necessary.
 
 The [selected tool excerpts](trace/steps.json) include a first union bound above one before the random sign was introduced, the revised finite sum and verification outputs. They are excerpts from technical events, not a complete trajectory. The exact proof uses the upward-rounded finite sum in check.py. Earlier numerical exploration alone would not have certified the inequality.
+
+## 15:43 · Independent construction
+
+The seed response factors with odd offsets 1, 5, 7, 9 and 19. This allows a centered auxiliary pair on each side of the main one, with their contributions in quadrature. The [direct argument](direct.md) uses inclusion-exclusion for the spacing choices and improves the error term for this family. The finite Python check also verifies the exact seed factorization and template symmetry.

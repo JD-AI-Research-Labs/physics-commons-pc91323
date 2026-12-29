@@ -43,6 +43,11 @@ def pair_checks():
     u, v = text_block("overlap.md")
     require(u[:4] == v[-4:] == "ABBA")
     c = verify_pair(u, v, 5, 42)
+    product_filter = [1]
+    for b in (1, 5, 7, 9, 19):
+        f = product_filter
+        product_filter = [x - y for x, y in zip(f + [0]*b, [0]*b + f)]
+    require(c == product_filter)
     require(all(sum(c[i::3]) == 0 for i in range(3)))
     x, y = u + "A" + v, v + "A" + u
     verify_pair(x, y, 6, 85)
@@ -82,6 +87,7 @@ def phi_poly(q):
 def transfer_checks():
     row, = text_block("transfer.md")
     poly = [{"+": 1, "0": 0, "-": -1}[letter] for letter in row]
+    require(poly == poly[::-1])
     require(len(poly) == 63 and abs(poly[-1]) == 1)
     moments = [sum(t * i ** k for i, t in enumerate(poly)) for k in range(7)]
     require(moments == [0] * 6 + [-227381760])
