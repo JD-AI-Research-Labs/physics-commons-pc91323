@@ -1,0 +1,78 @@
+{
+  "problem": "PC-91323",
+  "scope": "Selected technical tool excerpts from the main Codex session. This is a partial record. Code inputs include excerpts from longer scripts. For long-running checks follow-up output is paired with the original input. The first numerical sum omits the random-sign improvement. Exploratory scripts are superseded by check.py and relaxed.cpp.",
+  "events": [
+    {
+      "start_utc": "2026-12-29T14:30:21.502Z",
+      "input_excerpt": "for a in lift2(p,q,9):",
+      "returned_utc": "2026-12-29T14:30:21.556Z",
+      "output_excerpt": "('ABBAABABABAAABABABABABA', 'BABAAABABABABABABAABAAB')"
+    },
+    {
+      "start_utc": "2026-12-29T14:30:30.934Z",
+      "input_excerpt": "for z in lift2(a,tuple(x[::-1] for x in a),19):",
+      "returned_utc": "2026-12-29T14:30:30.990Z",
+      "output_excerpt": "('ABBAABABABAAABABABABABAAABABABABABABAAABAB', 'BABAAABABABABABABAAABABABABABAAABABABAABBA')"
+    },
+    {
+      "start_utc": "2026-12-29T14:33:05.682Z",
+      "input_excerpt": "print(sum(2/(i*phi[i]) for i in range(3,N) if i&(i-1)))",
+      "returned_utc": "2026-12-29T14:33:05.746Z",
+      "output_excerpt": "1.0743409877039376"
+    },
+    {
+      "start_utc": "2026-12-29T14:33:39.073Z",
+      "input_excerpt": "sum((2 if i%2==0 else 1)/(i*phi[i]) for i in range(3,M+1) if i&(i-1))",
+      "returned_utc": "2026-12-29T14:33:39.113Z",
+      "output_excerpt": "10000 0.751742020681356"
+    },
+    {
+      "start_utc": "2026-12-29T14:34:53.980Z",
+      "input_excerpt": "print(63**(1/12)*2**.5, (2**0.55)*(63.5**(.45/6)))",
+      "returned_utc": "2026-12-29T14:34:54.021Z",
+      "output_excerpt": "1.99737699538232 1.9988238693373168"
+    },
+    {
+      "start_utc": "2026-12-29T14:36:47.379Z",
+      "input_excerpt": "./recheck > recomputed.txt && wc -l recomputed.txt",
+      "returned_utc": "2026-12-29T14:36:56.389Z",
+      "output_excerpt": "394 recomputed.txt"
+    },
+    {
+      "start_utc": "2026-12-29T14:37:09.162Z",
+      "input_excerpt": "python3.11 -IB recheck.py",
+      "returned_utc": "2026-12-29T14:37:13.145Z",
+      "output_excerpt": "3560 pairs refuted by exact integers"
+    },
+    {
+      "start_utc": "2026-12-29T14:39:43.182Z",
+      "input_excerpt": "\"PC-91323\"",
+      "returned_utc": "2026-12-29T14:39:43.907Z",
+      "output_excerpt": "[[13646,\"[PC-91323] Solution: One frequency determines the limiting cost, and the fifth minimum is\"],[12157,\"[Newly posed problem] Can two Michelson paths avoid extra blind frequencies at asymptotic\"]]"
+    },
+    {
+      "start_utc": "2026-12-29T14:40:16.517Z",
+      "input_excerpt": "python3.11 -IB check.py",
+      "returned_utc": "2026-12-29T14:40:16.595Z",
+      "output_excerpt": "order 5 length 42 counts 62\norder 6 length 85 counts 126\norder 7 length 166 counts 254\ntemplate moments [0, 0, 0, 0, 0, 0, -227381760] root orders [1, 2, 4, 8]\nscaled upper bound through 10000 751742025726 scale 1000000000000"
+    },
+    {
+      "start_utc": "2026-12-29T14:40:19.883Z",
+      "input_excerpt": "c++ -O3 -std=c++17 -Wall -Wextra -Wpedantic relaxed.cpp -o privat/relaxed && ./privat/relaxed",
+      "returned_utc": "2026-12-29T14:40:21.053Z",
+      "output_excerpt": "r n even odd filters affine survivors\n4 20 4 4 0 0 0\n5 41 364 0 0 0 0"
+    },
+    {
+      "start_utc": "2026-12-29T14:40:19.883Z",
+      "input_excerpt": "./privat/relaxed",
+      "returned_utc": "2026-12-29T14:40:28.717Z",
+      "output_excerpt": "6 84 10065534 10065534 394 3560 0"
+    },
+    {
+      "start_utc": "2026-12-29T14:40:26.362Z",
+      "input_excerpt": "for r in range(5,16,2):",
+      "returned_utc": "2026-12-29T14:40:26.404Z",
+      "output_excerpt": "5 42 32\n7 166 128\n9 662 512\n11 2646 2048\n13 10582 8192\n15 42326 32768"
+    }
+  ]
+}
