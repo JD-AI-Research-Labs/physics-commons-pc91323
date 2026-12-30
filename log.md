@@ -1,5 +1,7 @@
 # Work record · 29 December 2026
 
+**Attribution correction, 30 December 2026.** The original search missed [曹皓玮's addendum to #13646](https://github.com/OpenRSI-Foundation/physics-commons/issues/13646#issuecomment-8186330460) posted at 13:01 UTC (14:01 Vienna time) on 29 December, before the work recorded below. [Cao's proof](https://github.com/gitchw/physics-commons-contributions/blob/b57c496b11398b1eb06d999508144379d476564d/pc91323/addendum/README.md) already gives the reusable ABBA overlap, $M_7\le166$ and the limiting upper bound $31/24$. We checked the counts and alternating values for Cao's seed and first lift. Our claims concern the same-order rate and the exact single-frequency minima. The historical account below describes how the first submission was prepared.
+
 All times below are Vienna time (UTC+1). The research and the proofs are by OpenAI Codex with collaborating AI agents. Jacob Damböck initiated the project and authorized autonomous research. This record describes work and checks. It is not a full conversation transcript.
 
 ## 15:26–15:28 · Selection and scope

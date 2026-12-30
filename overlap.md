@@ -1,5 +1,7 @@
 # Reusing a common end in a Michelson pair
 
+[曹皓玮 (Cao) posted the reusable ABBA construction on #13646](https://github.com/OpenRSI-Foundation/physics-commons/issues/13646#issuecomment-8186330460) on 29 December 2026 at 13:01 UTC. The [addendum at b57c496](https://github.com/gitchw/physics-commons-contributions/blob/b57c496b11398b1eb06d999508144379d476564d/pc91323/addendum/README.md) already gives $M_7\le166$ and $\lim_{r\to\infty}N_r/2^r\le31/24$. We use these as prior bounds. This note gives a length-42 starting pair for the [centered construction](direct.md). The [same-order transfer rate](transfer.md) and the [exact relaxed minima](relaxed.md) are separate results.
+
 Use the slow-time pullbacks $D_a f(x)=f(x-\epsilon L_a(x))$ on analytic functions. The pullback of a word is the product in written order because it evaluates $f$ at the final point. Equality of endpoints through order $r$ for every starting point and both delays is equivalent to $D_u-D_v=O(\epsilon^{r+1})$, by Taylor expansion and application to the identity function. Work with formal series. Each pullback has constant term the identity and hence a formal inverse.
 
 For equal-length $u,v$ let $P_{u,v}(z)=\sum_j([u_j=A]-[v_j=A])z^j$, starting at index zero. We call $M_r$ the minimum length per word subject to the delay test and $P(-1)\ne0$, and $N_r$ the corresponding minimum requiring $P(z)\ne0$ everywhere on the unit circle except 1.
@@ -52,8 +54,8 @@ Let $n_k$ denote the length after $k$ cycles. Then
 $$
  M_{5+2k}\le n_k=\left(42-\tfrac23\right)4^k+\tfrac23.
 $$
-In particular $M_7\le166$ versus 170 for the ordinary odd-spacing construction. The intermediate pair in each cycle has length $2n_k+1$ at order $6+2k$. Thus at every order $r\ge5$,
+This recovers Cao's $M_7\le166$. To compare the recurrences, the intermediate pair at order $6+2k$ has length $l_k=2n_k+1$. Hence $l_0=85$ and $l_{k+1}=4l_k-7$, exactly the recurrence in Cao's addendum. The two parity classes give, for every $r\ge5$,
 $$
  M_r\le\frac{31}{24}\,2^r+\frac73.
 $$
-Together with the transfer bound this gives $N_r\le(31/24)2^r+O(\theta^r)$ for every $\theta>\sqrt{2}\,63^{1/12}$. The 42-letter pair is a seed for the relaxed problem only. Its three coefficient sums by residue class modulo three are zero (also checked by the program), so it is blind at primitive cube roots. The result does not determine whether the asymptotic factor equals one.
+The transfer estimate gives an explicit error rate at Cao's limiting bound, $N_r\le(31/24)2^r+O(\theta^r)$ for every $\theta>\sqrt{2}\,63^{1/12}$. The 42-letter pair is a seed for the relaxed problem only. Its three coefficient sums by residue class modulo three are zero (also checked by the program), so it is blind at primitive cube roots. The result does not determine whether the asymptotic factor equals one.
